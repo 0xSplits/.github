@@ -1,12 +1,12 @@
 # Splits
 
-> Onchain financial infrastructure for builders. A full-stack financial operations platform -- built on open source payment contracts that run for free, forever.
+> Onchain financial infrastructure for builders. A full-stack financial operations platform -- built on open source payment contracts that still run onchain.
 
 - Website: https://splits.org
 - Treasury (modern banking for startups): https://splits.org/treasury
 - Personal (a wallet purpose-built for builders): https://splits.org/personal
 - Treasury and Personal docs: https://splits.org/docs
-- Treasury app: https://app.splits.org
+- Treasury and Personal app: https://app.splits.org
 - Protocol (contracts, docs, guides): https://github.com/0xSplits/protocol
 - GitHub: https://github.com/0xSplits
 
@@ -28,6 +28,8 @@
 #### splits-contracts-monorepo
 - Purpose: Crosschain, multi-signature accounts (ERC-4337, passkey support)
 - Language: Solidity 0.8.23
+- Build: Foundry + Turborepo + pnpm
+- Key files: AGENTS.md, CLAUDE.md, packages/smart-vaults/
 - Note: Smart accounts are in the same monorepo as the open source contracts.
 
 #### splits-connect
@@ -36,7 +38,7 @@
 
 ## Protocol — Open source contracts
 
-Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts still run onchain; the protocol is self-serve and unsupported (no app, no API, no bug bounty).
+Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts still run onchain; the protocol is self-serve (no Explorer, no data API, no support, no bug bounty).
 
 - Split: Distribute funds to recipients by percentage. Supports pull (gas-efficient) and push (direct) modes.
 - Waterfall: Sequential payments -- priority tranches filled in order.
