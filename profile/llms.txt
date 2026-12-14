@@ -6,7 +6,8 @@
 - Treasury (modern banking for startups): https://splits.org/treasury
 - Personal (a wallet purpose-built for builders): https://splits.org/personal
 - Treasury and Personal docs: https://splits.org/docs
-- Protocol explorer: https://app.splits.org
+- Treasury and Personal app: https://app.splits.org
+- Protocol (contracts, docs, guides): https://github.com/0xSplits/protocol
 - GitHub: https://github.com/0xSplits
 
 ## Treasury & Personal: Permissionless financial ops for startups & builders
@@ -27,15 +28,17 @@
 #### splits-contracts-monorepo
 - Purpose: Crosschain, multi-signature accounts (ERC-4337, passkey support)
 - Language: Solidity 0.8.23
+- Build: Foundry + Turborepo + pnpm
+- Key files: AGENTS.md, CLAUDE.md, packages/smart-vaults/
 - Note: Smart accounts are in the same monorepo as the open source contracts.
 
 #### splits-connect
 - Purpose: Browser extension for Splits
 - Language: TypeScript
 
-## Protocol — Open source contracts & tools
+## Protocol — Open source contracts
 
-Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed.
+Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts are available onchain and the protocol is self-serve.
 
 - Split: Distribute funds to recipients by percentage. Supports pull (gas-efficient) and push (direct) modes.
 - Waterfall: Sequential payments -- priority tranches filled in order.
@@ -43,39 +46,10 @@ Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250
 
 ### Repos
 
-#### splits-contracts-monorepo
-- Purpose: v2 Split contracts + smart accounts (ERC-4337)
-- Language: Solidity 0.8.23
-- Build: Foundry + Turborepo + pnpm
-- Key files: AGENTS.md, CLAUDE.md, packages/splits-v2/, packages/smart-vaults/
-- Docs: packages/splits-v2/docs/contracts.md, packages/splits-v2/docs/integration-patterns.md
-- Note: Primary contracts repo. Contains splits-v2 and smart-vaults packages.
-
-#### splits-contracts
-- Purpose: v1 core splitting contracts (SplitMain)
-- Language: Solidity
-- Note: Legacy. v2 in splits-contracts-monorepo is the active version.
-
-#### splits-waterfall
-- Purpose: Waterfall payment contracts (sequential distribution)
-- Language: Solidity
-- Build: Foundry
-
-#### splits-swapper
-- Purpose: Swapper contracts (automatic token conversion)
-- Language: Solidity
-- Build: Foundry
-
-#### splits-sdk
-- Purpose: JS/TS SDK and React hooks for interacting with Splits contracts
-- Language: TypeScript
-- Build: pnpm workspaces
-- Packages: @0xsplits/splits-sdk, @0xsplits/splits-sdk-react
-
-#### docs
-- Purpose: Documentation site (splits.org/protocol/docs)
-- Language: TypeScript
-- URL: https://splits.org/protocol/docs
+#### protocol
+- Purpose: Everything for using the protocol: contract addresses per chain, docs, step-by-step guides, links to each contract's source
+- URL: https://github.com/0xSplits/protocol
+- Key files: AGENTS.md, llms.txt, deployments/, docs/, guides/
 
 ## Architecture Notes
 
@@ -88,5 +62,6 @@ Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250
 ## Agent Entry Points
 
 - Org-level: https://github.com/0xSplits/.github/blob/main/AGENTS.md
+- Protocol: https://github.com/0xSplits/protocol/blob/main/AGENTS.md
 - Contracts: https://github.com/0xSplits/splits-contracts-monorepo/blob/main/AGENTS.md
 - Contracts (Claude-specific): https://github.com/0xSplits/splits-contracts-monorepo/blob/main/CLAUDE.md
