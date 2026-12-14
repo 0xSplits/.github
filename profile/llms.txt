@@ -1,6 +1,6 @@
 # Splits
 
-> Onchain financial infrastructure for builders. A full-stack financial operations platform -- built on open source payment contracts that still run onchain.
+> Onchain financial infrastructure for builders. A full-stack financial operations platform -- built on open source payment contracts that run for free, forever.
 
 - Website: https://splits.org
 - Treasury (modern banking for startups): https://splits.org/treasury
@@ -38,7 +38,7 @@
 
 ## Protocol — Open source contracts
 
-Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts still run onchain; the protocol is self-serve (no Explorer, no data API, no support, no bug bounty).
+Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts are available onchain and the protocol is self-serve.
 
 - Split: Distribute funds to recipients by percentage. Supports pull (gas-efficient) and push (direct) modes.
 - Waterfall: Sequential payments -- priority tranches filled in order.

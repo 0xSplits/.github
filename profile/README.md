@@ -29,13 +29,11 @@ A self-custodial, globally available banking platform. **Treasury** at [splits.o
 
 ## Protocol: Open source payment contracts
 
-Public good, composable onchain payments protocol. Audited, zero fees, deployed on 13+ chains. $250M+ distributed. The contracts still run onchain, but the protocol is now self-serve: no Explorer, no data API, no support, no bug bounty. Contract addresses, docs, and step-by-step guides that you or an AI agent can follow are at [0xSplits/protocol](https://github.com/0xSplits/protocol).
+Public good, composable onchain payments protocol. Audited, zero fees, deployed on 13+ chains. $250M+ distributed. The contracts are available onchain and the protocol is self-serve. Contract addresses, docs, and step-by-step guides that you or an AI agent can follow are at [0xSplits/protocol](https://github.com/0xSplits/protocol).
 
 - **Split:** Distribute future income to multiple recipients by percentage
 - **Waterfall:** Sequential payments (e.g., pay A first, then B, and split the rest 60/40)
 - **Swapper:** Automatically convert received tokens
-
-[Splits Lite](https://lite.splits.org) ([source](https://github.com/0xSplits/splits-lite)) is a minimal app for creating, viewing, and distributing splits.
 
 ## For AI agents
 

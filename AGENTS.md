@@ -4,7 +4,7 @@
 
 Onchain financial operations for builders. Two pillars:
 
-**Protocol — Open source contracts** -- Public good payment primitives that still run onchain. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. Self-serve: no Explorer, no data API, no support, no bug bounty. Addresses, docs, and step-by-step guides are in [0xSplits/protocol](https://github.com/0xSplits/protocol).
+**Protocol — Open source contracts** -- Public good payment primitives that run for free, forever. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts are available onchain and the protocol is self-serve. Addresses, docs, and step-by-step guides are in [0xSplits/protocol](https://github.com/0xSplits/protocol).
 - **Split** -- distribute funds to N recipients by percentage
 - **Waterfall** -- sequential/priority-based distribution
 - **Swapper** -- automatic token conversion
