@@ -4,7 +4,7 @@
 
 Onchain financial operations for builders. Two pillars:
 
-**Protocol — Open source contracts & tools** -- Public good payment primitives that run for free, forever. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. Explorer at [app.splits.org](https://app.splits.org).
+**Protocol — Open source contracts** -- Public good payment primitives that still run onchain. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. Self-serve and unsupported: no app, no API, no bug bounty. Addresses, docs, and step-by-step guides are in [0xSplits/protocol](https://github.com/0xSplits/protocol).
 - **Split** -- distribute funds to N recipients by percentage
 - **Waterfall** -- sequential/priority-based distribution
 - **Swapper** -- automatic token conversion
@@ -21,12 +21,8 @@ Start with the repo that matches your task:
 
 | Repo | When to look here |
 |------|------------------|
-| `splits-contracts-monorepo` | Writing, auditing, or integrating with v2 contracts or smart accounts (ERC-4337). **Has its own AGENTS.md and CLAUDE.md.** |
-| `splits-contracts` | Working with v1 contracts (legacy -- prefer v2) |
-| `splits-sdk` | Building JS/TS integrations, React UIs, or querying splits data |
-| `splits-waterfall` | Waterfall-specific contract work |
-| `splits-swapper` | Swapper-specific contract work |
-| `docs` | Documentation site at splits.org/protocol/docs |
+| `splits-contracts-monorepo` | Writing or auditing v2 contract source, or smart accounts (ERC-4337). **Has its own AGENTS.md and CLAUDE.md.** |
+| `protocol` | Using the protocol contracts (Split, Waterfall, Swapper, and more): addresses, docs, guides, and links to each contract's source. **Has its own AGENTS.md.** |
 | `splits-connect` | Minimal browser extension for smart accounts (4337) |
 
 ## Common Dev Patterns
@@ -42,7 +38,7 @@ Start with the repo that matches your task:
 ### SDK / Frontend (TypeScript)
 - **Package manager:** pnpm
 - **Workspaces:** pnpm workspaces
-- **Key packages:** `@0xsplits/splits-sdk`, `@0xsplits/splits-sdk-react`
+- **Key packages:** `@0xsplits/splits-sdk`, `@0xsplits/splits-sdk-react` (protocol SDK, unmaintained; its data API methods no longer work)
 
 ## Key Architecture Concepts
 
@@ -58,9 +54,8 @@ For contract-level details (architecture, build commands, gotchas, deployment):
 - [`splits-contracts-monorepo/AGENTS.md`](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/AGENTS.md)
 - [`splits-contracts-monorepo/CLAUDE.md`](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/CLAUDE.md)
 
-For integration patterns and API docs:
-- [splits.org/protocol/docs](https://splits.org/protocol/docs)
-- [`splits-sdk` README](https://github.com/0xSplits/splits-sdk)
+For using the protocol contracts (addresses, docs, guides):
+- [`protocol/AGENTS.md`](https://github.com/0xSplits/protocol/blob/main/AGENTS.md)
 
 Machine-readable org index:
 - [`llms.txt`](https://github.com/0xSplits/.github/blob/main/profile/llms.txt)
