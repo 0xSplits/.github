@@ -1,5 +1,7 @@
 # Splits agent guide
 
+Every public content page on splits.org is available as Markdown. Replace the trailing slash with `.md`. For example, `/docs/accounts/` becomes [`/docs/accounts.md`](https://splits.org/docs/accounts.md). For the homepage, use [`/index.md`](https://splits.org/index.md). The [sitemap](https://splits.org/sitemap.md) lists all pages, including blog posts and changelog entries.
+
 ## Choose the right project
 
 | Task | Start here |

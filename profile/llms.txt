@@ -2,6 +2,8 @@
 
 > Self-custodied accounts for people, teams, and AI agents. Splits also maintains public resources for using the onchain payment protocol directly.
 
+Every public content page on splits.org is available as Markdown. Replace the trailing slash with `.md`. For example, `/docs/accounts/` becomes [`/docs/accounts.md`](https://splits.org/docs/accounts.md). For the homepage, use [`/index.md`](https://splits.org/index.md). The [sitemap](https://splits.org/sitemap.md) lists all pages, including blog posts and changelog entries.
+
 ## Products
 
 - [Treasury](https://splits.org/treasury/): Payroll, invoicing, vendor payments, and accounting for teams.

@@ -26,7 +26,7 @@ See [networks and assets](https://splits.org/docs/introduction/networks-and-asse
 
 For a Splits workspace, start with [Agents & API](https://splits.org/docs/introduction/agents/). To interact directly with payment contracts, use the [protocol agent guide](https://github.com/0xSplits/protocol/blob/main/AGENTS.md).
 
-[Repository guide](https://github.com/0xSplits/.github/blob/main/AGENTS.md) · [Machine-readable index](https://github.com/0xSplits/.github/blob/main/profile/llms.txt)
+[Repository guide](https://github.com/0xSplits/.github/blob/main/AGENTS.md) · [Organization index](https://github.com/0xSplits/.github/blob/main/profile/llms.txt) · [Website guide and index](https://splits.org/llms.txt)
 
 ## Security
 
