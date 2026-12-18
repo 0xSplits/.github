@@ -23,7 +23,6 @@ A self-custodial, globally available banking platform. **Treasury** at [splits.o
 | Repo | Description | Language |
 |------|-------------|----------|
 | [splits-smart-vaults](https://github.com/0xSplits/splits-contracts-monorepo/tree/main/packages/smart-vaults) | Crosschain, multi-signature accounts (ERC-4337) | Solidity |
-| [splits-docs](https://github.com/0xSplits/splits-docs) | Documentation site source | TypeScript |
 | [splits-connect](https://github.com/0xSplits/splits-connect) | Browser extension | TypeScript |
 | [splits-cli](https://github.com/0xSplits/splits-cli) | CLI and MCP server | TypeScript |
 
