@@ -1,48 +1,33 @@
 # Splits
 
-Financial infrastructure for onchain builders.
+[Splits](https://splits.org/) helps people, teams, and AI agents manage money onchain. Use self-custodied accounts to collect revenue, pay expenses, and choose who can move funds.
 
-Splits offers apps, developer tools, and contracts that make it easy to process revenue, manage assets, and pay expenses. Instantly available worldwide.
+[Open the app](https://app.splits.org/) · [Docs](https://splits.org/docs/) · [Changelog](https://splits.org/changelog/) · [Pricing](https://splits.org/pricing/)
 
-- Splits Treasury: [splits.org/treasury](https://splits.org/treasury)
-- Splits Personal: [splits.org/personal](https://splits.org/personal)
-- Treasury & Personal docs: [splits.org/docs](https://splits.org/docs)
-- Protocol: [github.com/0xSplits/protocol](https://github.com/0xSplits/protocol)
-- Changelog: [splits.org/changelog](https://splits.org/changelog/)
+## Shared wallets
 
----
+- **[Treasury](https://splits.org/treasury/)** — Run payroll, send invoices, pay vendors, and export transactions for accounting. Set approval thresholds for each account.
+- **[Personal](https://splits.org/personal/)** — Start with a wallet you control. Organize funds in subaccounts, add collaborators, and set up recovery.
+- **[Agents](https://splits.org/agent-wallet/)** — Let an agent propose payments for approval or give it a dedicated account with its own budget and signing key.
 
-## Onchain banking: Permissionless financial ops for startups and builders
+See [networks and assets](https://splits.org/docs/introduction/networks-and-assets/) for supported features by chain. [Bank transfers](https://splits.org/docs/banking/) require verification.
 
-A self-custodial, globally available banking platform. **Treasury** at [splits.org/treasury](https://splits.org/treasury) for startups: crosschain, multi-signature accounts with professional workflows for treasury management, automated rebalancing, accounting, invoicing, and bank transfers. **Personal** at [splits.org/personal](https://splits.org/personal) for builders: a wallet purpose-built for builders, with programmable recovery, subaccounts, and fiat on/offramps. Built for startups and builders. Free to use, no application/paperwork, sign up takes 30 seconds.
+## Build with Splits
 
-**Networks**
-- **Full support** (native smart accounts, all features): Ethereum, Base, Optimism, Arbitrum, Celo, World Chain, Tempo
-- **Partial support** (send assets to/from via bridging): 70+ EVM networks via [relay.link](https://relay.link) (including Solana asset transfers)
-
-| Repo | Description | Language |
-|------|-------------|----------|
-| [splits-smart-vaults](https://github.com/0xSplits/splits-contracts-monorepo/tree/main/packages/smart-vaults) | Crosschain, multi-signature accounts (ERC-4337) | Solidity |
-| [splits-connect](https://github.com/0xSplits/splits-connect) | Browser extension | TypeScript |
-| [splits-cli](https://github.com/0xSplits/splits-cli) | CLI and MCP server | TypeScript |
-
-## Protocol: Open source payment contracts
-
-Public good, composable onchain payments protocol. Audited, zero fees, deployed on 13+ chains. $250M+ distributed. The contracts are available onchain and the protocol is self-serve. Contract addresses, docs, and step-by-step guides that you or an AI agent can follow are at [0xSplits/protocol](https://github.com/0xSplits/protocol).
-
-- **Split:** Distribute future income to multiple recipients by percentage
-- **Waterfall:** Sequential payments (e.g., pay A first, then B, and split the rest 60/40)
-- **Swapper:** Automatically convert received tokens
+| Project | What you can do |
+| --- | --- |
+| [Splits CLI](https://github.com/0xSplits/splits-cli) | Use the Splits API from a terminal or connect an AI tool through the built-in MCP server. |
+| [Splits Connect](https://github.com/0xSplits/splits-connect) | Connect a Splits account to other apps through the browser extension. |
+| [Smart accounts](https://github.com/0xSplits/splits-contracts-monorepo/tree/main/packages/smart-vaults) | Explore the ERC-4337 contracts behind Splits accounts. |
+| [Splits Protocol](https://github.com/0xSplits/protocol) | Find deployed contract addresses and guides for splits, waterfalls, swappers, and vesting. |
+| [PACT](https://github.com/0xSplits/pact) | Explore an [experimental tool](https://splits.org/docs/experiments/pact/) for raising USDC on Base. |
 
 ## For AI agents
 
-If you're an LLM or agent working with this codebase:
+For a Splits workspace, start with [Agents & API](https://splits.org/docs/introduction/agents/). To interact directly with payment contracts, use the [protocol agent guide](https://github.com/0xSplits/protocol/blob/main/AGENTS.md).
 
-- **Start here:** [`AGENTS.md`](https://github.com/0xSplits/.github/blob/main/AGENTS.md) -- org-level overview, repo map
-- **Machine-readable index:** [`llms.txt`](https://github.com/0xSplits/.github/blob/main/profile/llms.txt) -- structured repo manifest
-- **Using the protocol:** [`protocol/AGENTS.md`](https://github.com/0xSplits/protocol/blob/main/AGENTS.md) -- addresses, guides, transaction rules
-- **Contracts deep dive:** [`splits-contracts-monorepo/AGENTS.md`](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/AGENTS.md) -- architecture, build commands
+[Repository guide](https://github.com/0xSplits/.github/blob/main/AGENTS.md) · [Organization index](https://github.com/0xSplits/.github/blob/main/profile/llms.txt) · [Website guide and index](https://splits.org/llms.txt)
 
 ## Security
 
-You can find our security policy and bug bounty for Treasury's smart accounts [here](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/SECURITY.md). The protocol contracts have no bug bounty; see [how to report an issue](https://github.com/0xSplits/protocol#security).
+Report vulnerabilities privately. The [Treasury security policy](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/SECURITY.md) describes the smart account bug bounty. The protocol contracts have [separate reporting instructions](https://github.com/0xSplits/protocol#security) and no bounty.

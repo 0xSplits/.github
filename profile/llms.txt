@@ -1,67 +1,30 @@
 # Splits
 
-> Onchain financial infrastructure for builders. A full-stack financial operations platform -- built on open source payment contracts that run for free, forever.
+> Self-custodied accounts for people, teams, and AI agents. Splits also maintains public resources for using the onchain payment protocol directly.
 
-- Website: https://splits.org
-- Treasury (modern banking for startups): https://splits.org/treasury
-- Personal (a wallet purpose-built for builders): https://splits.org/personal
-- Treasury and Personal docs: https://splits.org/docs
-- Treasury and Personal app: https://app.splits.org
-- Protocol (contracts, docs, guides): https://github.com/0xSplits/protocol
-- GitHub: https://github.com/0xSplits
+Every public content page on splits.org is available as Markdown. Replace the trailing slash with `.md`. For example, `/docs/accounts/` becomes [`/docs/accounts.md`](https://splits.org/docs/accounts.md). For the homepage, use [`/index.md`](https://splits.org/index.md). The [sitemap](https://splits.org/sitemap.md) lists all pages, including blog posts and changelog entries.
 
-## Treasury & Personal: Permissionless financial ops for startups & builders
+## Products
 
-**Treasury** at splits.org/treasury: modern banking for established startups. Crosschain, multi-signature accounts with professional workflows for treasury management, automated rebalancing, accounting, invoicing, and bank transfers.
+- [Treasury](https://splits.org/treasury/): Payroll, invoicing, vendor payments, and accounting for teams.
+- [Personal](https://splits.org/personal/): A wallet for individuals with subaccounts, collaborators, and recovery options.
+- [Agents](https://splits.org/agent-wallet/): Dedicated accounts for agents, with configurable signing and approval requirements.
+- [App](https://app.splits.org/): Manage workspaces and accounts.
+- [Pricing](https://splits.org/pricing/): Current plans, fees, and limits.
 
-**Personal** at splits.org/personal: a wallet purpose-built for solo builders. Self-custodial, with programmable recovery, subaccounts, and fiat on/offramps.
+## Documentation and agent tools
 
-### Networks
+- [Organization guide](https://github.com/0xSplits/.github/blob/main/AGENTS.md): Choose a project and understand signing permissions.
+- [Product docs](https://splits.org/docs/): Workspaces, accounts, transactions, and integrations.
+- [Agents & API](https://splits.org/docs/introduction/agents.md): CLI and MCP setup, browser approval, scopes, proposals, and signing.
+- [Agent accounts](https://splits.org/solutions/ai-agents.md): Set up an agent budget and choose when a human must co-sign.
+- [Network support](https://splits.org/docs/introduction/networks-and-assets.md): Full and partial support by network and other transfer destinations.
+- [Splits CLI](https://github.com/0xSplits/splits-cli): Source and usage for the @splits/splits-cli package, including the MCP server.
+- [Splits Connect](https://github.com/0xSplits/splits-connect): Browser extension.
 
-- full-support: Ethereum, Base, Optimism, Arbitrum, Celo, World Chain
-  - Capabilities: native smart accounts (ERC-4337), full treasury management, all platform features
-- partial-support: 70+ EVM networks via relay.link (https://relay.link)
-  - Capabilities: send assets to these networks, bridge funds back; no native smart account on chain
+## Contracts and experiments
 
-### Repos
-
-#### splits-contracts-monorepo
-- Purpose: Crosschain, multi-signature accounts (ERC-4337, passkey support)
-- Language: Solidity 0.8.23
-- Build: Foundry + Turborepo + pnpm
-- Key files: AGENTS.md, CLAUDE.md, packages/smart-vaults/
-- Note: Smart accounts are in the same monorepo as the open source contracts.
-
-#### splits-connect
-- Purpose: Browser extension for Splits
-- Language: TypeScript
-
-## Protocol — Open source contracts
-
-Public good payment primitives. Audited, zero fees, deployed on 13+ chains, $250M+ distributed. The contracts are available onchain and the protocol is self-serve.
-
-- Split: Distribute funds to recipients by percentage. Supports pull (gas-efficient) and push (direct) modes.
-- Waterfall: Sequential payments -- priority tranches filled in order.
-- Swapper: Automatic token conversion on receipt.
-
-### Repos
-
-#### protocol
-- Purpose: Everything for using the protocol: contract addresses per chain, docs, step-by-step guides, links to each contract's source
-- URL: https://github.com/0xSplits/protocol
-- Key files: AGENTS.md, llms.txt, deployments/, docs/, guides/
-
-## Architecture Notes
-
-- SplitsWarehouse (ERC6909) is the central token accounting layer in v2.
-- Token IDs in warehouse = uint256(uint160(tokenAddress)).
-- Split recipients must be sorted by address (ascending).
-- Native ETH is wrapped as WETH internally by the warehouse.
-- Smart accounts use ERC-4337 v0.7 EntryPoint (0x0000000071727De22E5E9d8BAf0edAc6f37da032).
-
-## Agent Entry Points
-
-- Org-level: https://github.com/0xSplits/.github/blob/main/AGENTS.md
-- Protocol: https://github.com/0xSplits/protocol/blob/main/AGENTS.md
-- Contracts: https://github.com/0xSplits/splits-contracts-monorepo/blob/main/AGENTS.md
-- Contracts (Claude-specific): https://github.com/0xSplits/splits-contracts-monorepo/blob/main/CLAUDE.md
+- [Smart accounts](https://github.com/0xSplits/splits-contracts-monorepo/tree/main/packages/smart-vaults): ERC-4337 account contracts.
+- [Splits Protocol](https://github.com/0xSplits/protocol): Payment contracts, chain-specific deployments, and direct usage guides.
+- [Protocol agent guide](https://github.com/0xSplits/protocol/blob/main/AGENTS.md): Read contracts, distribute funds, and withdraw earnings.
+- [PACT](https://splits.org/docs/experiments/pact/): Experimental fundraising tool on Base.
