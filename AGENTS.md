@@ -10,7 +10,7 @@ Every public content page on splits.org is available as Markdown. Replace the tr
 | Give an agent its own budget or require a human co-signer | [AI agent account setup](https://splits.org/solutions/ai-agents/) |
 | Connect a Splits account to a third-party app | [Splits Connect](https://github.com/0xSplits/splits-connect) |
 | Read or distribute a split, withdraw earnings, or look up a deployed contract | [Protocol agent guide](https://github.com/0xSplits/protocol/blob/main/AGENTS.md) and [deployments](https://github.com/0xSplits/protocol/tree/main/deployments) |
-| Work on smart account or Splits v2 contract code | [Contracts monorepo](https://github.com/0xSplits/splits-contracts-monorepo) and its [development instructions](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/CLAUDE.md) |
+| Work on smart account or Splits v2 contract code | [Contracts monorepo](https://github.com/0xSplits/splits-contracts-monorepo) and its [development instructions](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/AGENTS.md) |
 | Explore PACT, the experimental fundraising tool on Base | [PACT docs](https://splits.org/docs/experiments/pact/) and [source](https://github.com/0xSplits/pact) |
 
 ## Working with a Splits workspace
