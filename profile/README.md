@@ -30,4 +30,4 @@ For a Splits workspace, start with [Agents & API](https://splits.org/docs/introd
 
 ## Security
 
-Report vulnerabilities privately. The [Treasury security policy](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/SECURITY.md) describes the smart account bug bounty. The protocol contracts have [separate reporting instructions](https://github.com/0xSplits/protocol#security) and no bounty.
+Report vulnerabilities privately. The [security policy](https://github.com/0xSplits/splits-contracts-monorepo/blob/main/SECURITY.md) describes the bug bounty and how to report. The protocol contracts have [separate reporting instructions](https://github.com/0xSplits/protocol#security) and no bounty.
